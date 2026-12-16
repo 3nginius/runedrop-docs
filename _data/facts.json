@@ -12,7 +12,7 @@
   "basicYearly": "$19.50",
   "checkoutDays": "30",
   "cliDate": "December 16, 2026",
-  "cliVersion": "0.1.1",
+  "cliVersion": "0.1.2",
   "creditAutoBelow": "$2, $5, or $10",
   "creditDownloads": "$15",
   "creditFrom": "$15",

@@ -58,7 +58,12 @@ Put a link in quotes: it contains a `#`, which some shells read as the start of 
 - A download is written beside its final name first, checked against its fingerprint, and only then renamed. An interrupted download is never mistaken for a whole file.
 - `runedrop logout` removes the key from this computer. It still works until you revoke it on the account page.
 
+## Source code
+
+The program and its encryption core are open source, under the MIT or Apache 2.0 licence, at **[github.com/3nginius/runedrop-cli](https://github.com/3nginius/runedrop-cli)**. The repository also holds the protocol specification, so you can see exactly how your files are encrypted, build the program yourself, and report a security problem privately.
+
 ## Related
 
 - [API keys](../api-keys/)
 - [Command line](https://runedrop.app/command-line/) and [Developers](https://runedrop.app/developers/) on runedrop.app
+- [Source code on GitHub](https://github.com/3nginius/runedrop-cli)
