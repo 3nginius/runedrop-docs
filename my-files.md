@@ -1,0 +1,100 @@
+---
+title: "My files: your private encrypted drive"
+nav_order: 12
+permalink: /my-files/
+description: "My files is RuneDrop's private, end-to-end encrypted drive on every plan: upload files and folders, organise, select, move, search, preview and restore from the Trash."
+---
+{% assign f = site.data.facts %}
+# My files: your private encrypted drive
+
+My files comes with every [plan](../plans-and-pricing/). What you put there has no public link, never expires and opens only for you. Your files, their names and your folders are encrypted on your device with AES-256-GCM before anything is uploaded; RuneDrop stores only sealed data.
+
+Open it at [runedrop.app/files](https://runedrop.app/files/). If it asks, unlock it with your password or [recovery code](../recovery-code-and-passwords/).
+
+## Add files
+
+- **Drop** files or folders anywhere on the page. They go into the folder you are looking at.
+- Or press **Upload**, then **Upload files** or **Upload a folder**.
+- **New folder** makes a folder.
+- One file can be up to {{ f.planSize }}.
+
+**Uploads and downloads** shows each file's progress, speed and time left. Keep the tab open until it is done. A file that is already in the folder is skipped, with **Upload anyway** to add it again.
+
+## Open, download and preview
+
+- **Click** a file to open it: a video plays, a text file shows, a folder opens, and any other file shows its details, with **Download** and **Share a link**.
+- **Download** saves a file, or every file you selected, decrypted on your device.
+- **Watch** and **Read** work as on a download page: see [Watch videos and read text](../watch-videos-and-read-text/).
+
+## The menu
+
+Right-click a file or a folder for its menu:
+
+| Item | What it does |
+|:--|:--|
+| **Download** | Saves it, decrypted on your device |
+| **Rename** | A new name; names cannot have `/`, `\` or `:` in them |
+| **Move to…** | Into another folder |
+| **Share a link…** | A link to a copy: see [Share files from My files](../share-from-my-files/) |
+| **Details** | Type, size, space it takes, when it was added and changed, its folder and share links |
+| **Move to trash** | Into the Trash for {{ f.trashDays }} days |
+
+Right-click an empty space to upload files, upload a folder or make a new folder.
+
+## Select several
+
+- **Drag a box** around files with the mouse.
+- **Ctrl-click** (⌘-click on a Mac) adds or removes one file.
+- **Shift-click** selects a range.
+- **Ctrl+A** (⌘+A) selects everything in the folder.
+
+Then right-click the selection to download, move, share or trash it all at once. **Clear the selection**, or Esc, lets go.
+
+## Move
+
+Drag files onto a folder, or use **Move to…** and **Move here**. A folder cannot be moved into itself.
+
+## Keyboard
+
+| Key | Does |
+|:--|:--|
+| Delete (⌘+Backspace on a Mac) | Moves the selection to the Trash |
+| F2 | Renames the selected file |
+| Ctrl+A / ⌘+A | Selects everything here |
+| Esc | Clears the selection, or closes a menu |
+
+## Find things
+
+- **Search your files** finds names in every folder.
+- **Sort** orders by **Newest first**, **By name** or **Largest first**.
+- **Recent** lists what you added most recently, wherever it is.
+
+## Trash and undo
+
+- **Move to trash** keeps a file or folder for **{{ f.trashDays }} days**, then deletes it for good. Until then it still counts toward your storage.
+- **Restore** brings it back to its folder, or to the top of My files if that folder is gone.
+- After a move or a trip to the Trash, **Undo** shows for 10 seconds.
+- **Delete for good** and **Empty trash** cannot be undone, by you or by RuneDrop.
+
+## Links you sent
+
+Signed in, links you send from the home page are listed here too:
+
+- **Kept links**: transfers your plan keeps. Their links work until you delete them.
+- **Temporary links**: transfers that end by themselves, listed until their link stops working.
+
+Each shows when it was sent and how often it was downloaded, with **Copy** and **Delete**.
+
+## Storage
+
+Your plan's storage is shown beside the folders: what is used of your plan's room. **Get more room** opens the plans.
+
+## When a plan ends
+
+You can still download your files for {{ f.afterPlan }} days, one by one or all at once with **Download everything**. Nothing new can be added until the plan is back, and your folders, names and Trash stay as they are. {{ f.removalDays }} days after the end, the files are deleted for good unless you renew first.
+
+## Related
+
+- [Share files from My files](../share-from-my-files/)
+- [Plans and pricing](../plans-and-pricing/)
+- [API keys](../api-keys/), to use My files from your own programs

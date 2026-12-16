@@ -1,0 +1,54 @@
+title: RuneDrop Help Center
+description: >-
+  Guides to RuneDrop, end-to-end encrypted file sharing: send large files, make links expire,
+  protect them with a password, keep files in My files, plans, API keys and troubleshooting.
+url: https://docs.runedrop.app
+baseurl: ""
+lang: en_US
+
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+color_scheme: dark
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+logo: /assets/images/runedrop.svg
+favicon_ico: /favicon.ico
+
+# How search engines and link previews see the guides (jekyll-seo-tag).
+author: RuneDrop
+social:
+  name: RuneDrop
+  links:
+    - https://runedrop.app/
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/runedrop-card.png
+
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: Back to top
+
+aux_links:
+  "Open RuneDrop": https://runedrop.app/
+nav_external_links:
+  - title: Send files at runedrop.app
+    url: https://runedrop.app/
+  - title: Plans
+    url: https://runedrop.app/plans/
+  - title: How the encryption works
+    url: https://runedrop.app/how-it-works/
+
+footer_content: >-
+  RuneDrop encrypts files in your browser before they are uploaded; the key stays in the link.
+  <a href="https://runedrop.app/">runedrop.app</a> ·
+  <a href="https://runedrop.app/privacy/">Privacy</a> ·
+  <a href="https://runedrop.app/terms/">Terms</a> ·
+  <a href="https://runedrop.app/report/">Report a link</a>
+
+exclude:
+  - README.md
