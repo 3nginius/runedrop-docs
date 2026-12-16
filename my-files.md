@@ -22,9 +22,9 @@ Open it at [runedrop.app/files](https://runedrop.app/files/). If it asks, unlock
 
 ## Open, download and preview
 
-- **Click** a file to open it: a video plays, a text file shows, a folder opens, and any other file shows its details, with **Download** and **Share a link**.
+- **Click** a file to open it: a video plays, a picture or a text file shows, a folder opens, and any other file shows its details, with **Download** and **Share a link**.
 - **Download** saves a file, or every file you selected, decrypted on your device.
-- **Watch** and **Read** work as on a download page: see [Watch videos and read text](../watch-videos-and-read-text/).
+- **View**, **Watch** and **Read** work as on a download page: see [View pictures, watch videos and read text](../view-pictures-videos-and-text/).
 
 ## The menu
 
@@ -32,6 +32,7 @@ Right-click a file or a folder for its menu:
 
 | Item | What it does |
 |:--|:--|
+| **View**, **Watch** or **Read** | For a picture, a video or a text file: opens it in the page |
 | **Download** | Saves it, decrypted on your device |
 | **Rename** | A new name; names cannot have `/`, `\` or `:` in them |
 | **Move to…** | Into another folder |

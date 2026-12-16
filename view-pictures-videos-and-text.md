@@ -1,0 +1,55 @@
+---
+title: View pictures, watch videos and read text in the browser
+nav_order: 6
+permalink: /view-pictures-videos-and-text/
+redirect_from: /watch-videos-and-read-text/
+description: "View pictures, watch videos and read text files from a RuneDrop link or My files without downloading them first, decrypted on your device."
+---
+{% assign f = site.data.facts %}
+# View pictures, watch videos and read text in the browser
+
+Some files open right in the page, on a download page and in [My files](../my-files/). They are decrypted on your device, as a download would be.
+
+## View a picture
+
+Press **View** beside a picture, or click it in My files. The picture is decrypted on your device and checked against the sender's fingerprint before it is shown.
+
+- A picture larger than the window fits it at first. Click it, or press the magnifier, for its actual size, then drag or scroll to move around it. Click again to fit it to the window.
+- Of several pictures, go to the next or the previous one with the arrows at the sides, the arrow keys or a swipe on a phone. The top bar says which picture you are on, such as **2 of 12**.
+- **Download** saves the picture itself. A transparent part of a picture shows as faint squares.
+
+It offers JPG, PNG, GIF, WebP, AVIF, BMP and ICO files, and HEIC and TIFF where the browser can show them (Safari can). If the browser cannot show a picture, the page says so: download it and open it in another app. Pictures up to {{ f.viewSize }} open in the page; larger ones are downloaded.
+
+SVG drawings are never shown in the page, only downloaded: an SVG file can carry code, and RuneDrop does not run anything that someone sends you.
+
+## Watch a video
+
+Press **Watch** beside a video. RuneDrop's own player decrypts the video as it plays, with:
+
+- play and pause, a position bar and the time,
+- volume and mute,
+- playback speed,
+- picture in picture and full screen.
+
+It offers MP4, M4V, MOV, WebM, OGV and MKV files. Whether a given video plays depends on the browser and the video's format. If the browser cannot play it, the page says so: download the video and open it in another app.
+
+Some private windows do not let pages play videos this way. The page then says **This browser does not let pages play videos this way**; download the video instead.
+
+## Read a text file
+
+Press **Read** beside a text file, such as `.txt`, `.md`, `.log`, `.csv`, `.json`, subtitles, configuration files and source code. The reader has:
+
+- **Wrap long lines**, to fit long lines to the window,
+- **Copy the text**, to copy all of it,
+- **Download**, for the file itself.
+
+A very large file shows its beginning; download it to read all of it. A file that does not hold text is not shown.
+
+## Downloads and limits
+
+Viewing a picture, watching a video or reading a file counts as a download, also against a [download limit](../link-expiry/). On a link with one download left, the first picture, video or text you open uses it up; the rest of that link's files can still be opened and downloaded from the same page.
+
+## Related
+
+- [Download files from a link](../download-a-link/)
+- [My files](../my-files/)

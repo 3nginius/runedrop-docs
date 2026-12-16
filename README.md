@@ -13,7 +13,7 @@ RuneDrop encrypts files in your browser before they are uploaded and gives you a
 
 **Receiving**
 - [Download files from a link](https://docs.runedrop.app/download-a-link/)
-- [Watch videos and read text in the browser](https://docs.runedrop.app/watch-videos-and-read-text/)
+- [View pictures, watch videos and read text in the browser](https://docs.runedrop.app/view-pictures-videos-and-text/)
 - [Download speed](https://docs.runedrop.app/download-speed/)
 
 **Account and plans**

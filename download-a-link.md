@@ -32,7 +32,7 @@ To stop it, turn off **Remember on this device what I download** on any download
 
 ## Open files without downloading
 
-Videos and text files can be watched or read in the page: see [Watch videos and read text](../watch-videos-and-read-text/).
+Pictures, videos and text files can be viewed, watched or read in the page: see [View pictures, watch videos and read text](../view-pictures-videos-and-text/).
 
 ## Related
 

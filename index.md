@@ -23,7 +23,7 @@ These guides explain every feature, one question at a time.
 ## Receiving
 
 - [Download files from a link](download-a-link/): one by one or as a .zip, with resume and checks.
-- [Watch videos and read text in the browser](watch-videos-and-read-text/): without downloading first.
+- [View pictures, watch videos and read text in the browser](view-pictures-videos-and-text/): without downloading first.
 - [Download speed](download-speed/): {{ f.fastPerDay }} a day at full speed, and what changes on a plan.
 
 ## Your account and plans
