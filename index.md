@@ -1,6 +1,5 @@
 ---
-title: Home
-nav_order: 1
+nav_exclude: true
 permalink: /
 description: "Guides to RuneDrop, end-to-end encrypted file sharing: send large files, make links expire, add passwords, keep files in My files, plans and API keys."
 ---
