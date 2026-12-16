@@ -1,0 +1,22 @@
+// The name beside the mark, at the head of the navigation.
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.rd-mark {
+  flex: none;
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.rd-name {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.rd-section {
+  color: $grey-dk-000;
+  font-weight: 400;
+}
