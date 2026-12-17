@@ -26,7 +26,7 @@ A download counts when a person presses a download button, or watches or reads a
 ## Delete a transfer yourself
 
 - Right after sending: **Delete now** on the page that shows the link.
-- Signed in: in [My files](../my-files/), under **Kept links** or **Temporary links**, choose **Delete**.
+- Signed in: in [Drive](../my-files/), under **Kept links** or **Temporary links**, choose **Delete**.
 
 ## What "deleted" means
 

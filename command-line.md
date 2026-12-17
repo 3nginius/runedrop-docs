@@ -7,7 +7,7 @@ description: "Send and download encrypted RuneDrop links from a terminal or a sc
 {% assign f = site.data.facts %}
 # The runedrop command-line program
 
-`runedrop` sends files as links, downloads links and works with My files from a terminal or a script. It encrypts on your computer with the same core as the website, so RuneDrop sees no more than it does from a browser. Version {{ f.cliVersion }}, released {{ f.cliDate }}.
+`runedrop` sends files as links, downloads links and works with your Drive from a terminal or a script. It encrypts on your computer with the same core as the website, so RuneDrop sees no more than it does from a browser. Version {{ f.cliVersion }}, released {{ f.cliDate }}.
 
 ## Download
 
@@ -32,7 +32,7 @@ Run `runedrop --version` to check.
 
 ## First commands
 
-Sending and My files need an [API key](../api-keys/); downloading a link does not.
+Sending and your Drive need an [API key](../api-keys/); downloading a link does not.
 
 | Command | Does |
 |:--|:--|
@@ -41,12 +41,12 @@ Sending and My files need an [API key](../api-keys/); downloading a link does no
 | `runedrop send report.pdf photos/` | Sends files or folders as one link and prints it |
 | `runedrop send big.iso --temporary` | A link that ends {{ f.idleDays }} days after its last download |
 | `runedrop send notes.txt --expires 12h --downloads 1` | A link that ends after 12 hours or one download |
-| `runedrop get "<link>" -o downloads` | Downloads a link into a folder |
+| `runedrop get "<link>" -o downloads` | Lists what a link holds, asks, then downloads it into a folder |
 | `runedrop links` | The links this computer sent |
 | `runedrop delete <link>` | Stops a link this computer sent |
-| `runedrop files ls` | Lists My files |
-| `runedrop files put invoices/ --to Work` | Uploads into a folder of My files |
-| `runedrop files get Work/invoices -o .` | Downloads from My files |
+| `runedrop files ls` | Lists your Drive |
+| `runedrop files put invoices/ --to Work` | Uploads into a folder of your Drive |
+| `runedrop files get Work/invoices -o .` | Downloads from your Drive |
 | `runedrop files share Work/report.pdf --expires 7d` | Makes a share link |
 
 Put a link in quotes: it contains a `#`, which some shells read as the start of a comment. Every command explains itself with `--help`.
@@ -55,6 +55,8 @@ Put a link in quotes: it contains a `#`, which some shells read as the start of 
 
 - `--expires` takes 5 minutes to {{ f.days }} days for a link you send (`30m`, `12h`, `7d`), and 1 hour to 365 days, or `never`, for a share link.
 - On a plan, a link is kept until you delete it unless you say otherwise, as on the website.
+- `runedrop get` shows the names in a link and where they will be written, and asks before it downloads anything. In a script, where nobody can answer, pass `--yes`.
+- The names in a link are the sender's. A link with one file is written into the folder you name with `-o`, or the current one. A link with several files or with folders gets a folder of its own: the one you name, or a new `runedrop-…` folder. To write into a folder that already has things in it, pass `--force`; names that start with a dot need `--hidden` there.
 - A download is written beside its final name first, checked against its fingerprint, and only then renamed. An interrupted download is never mistaken for a whole file.
 - `runedrop logout` removes the key from this computer. It still works until you revoke it on the account page.
 

@@ -31,9 +31,9 @@ With the link alone, the page says **This transfer is protected** and asks for t
 - Do not reuse a password that protects anything else: the person you send it to will know it.
 - A forgotten password cannot be reset. RuneDrop does not have it, so the files can no longer be opened.
 
-## Share links from My files
+## Share links from your Drive
 
-[Share links](../share-from-my-files/) made from My files can have a password too, chosen when you press **Create link**.
+[Share links](../share-from-my-files/) made from your Drive can have a password too, chosen when you press **Create link**.
 
 ## Related
 

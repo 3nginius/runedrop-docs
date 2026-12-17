@@ -46,10 +46,10 @@ Some private windows, and some video formats, do not play in a page. Download th
 **A text file does not show.**
 It holds something other than text. Download it and open it in another app.
 
-## Account and My files
+## Account and Drive
 
-**My files says it cannot be opened in this browser.**
-The key is only in the browser where you made the account, or in your recovery code. Open My files there, or turn on a recovery code there and enter it here.
+**Drive says it cannot be opened in this browser.**
+The key is only in the browser where you made the account, or in your recovery code. Open Drive there, or turn on a recovery code there and enter it here.
 
 **I forgot my password.**
 Choose **Forgot your password?** on the log in screen. See [Recovery code and forgotten passwords](../recovery-code-and-passwords/).
@@ -57,7 +57,7 @@ Choose **Forgot your password?** on the log in screen. See [Recovery code and fo
 **The page says my account was changed from another browser or tab.**
 Your password, recovery code or vault changed elsewhere. Enter your password to open it again.
 
-**My files says there is no room.**
+**Drive says there is no room.**
 Your plan's storage is full. Delete something, empty the Trash, or move to a larger plan.
 
 **Too many attempts.**

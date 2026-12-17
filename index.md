@@ -1,7 +1,7 @@
 ---
 nav_exclude: true
 permalink: /
-description: "Guides to RuneDrop, end-to-end encrypted file sharing: send large files, make links expire, add passwords, keep files in My files, plans and API keys."
+description: "Guides to RuneDrop, end-to-end encrypted file sharing: send large files, make links expire, add passwords, keep files in your Drive, plans and API keys."
 ---
 {% assign f = site.data.facts %}
 # RuneDrop Help Center
@@ -33,14 +33,14 @@ These guides explain every feature, one question at a time.
 - [Plans and pricing](plans-and-pricing/): Free, Basic, Ultimate and Pay as you go side by side.
 - [Pay as you go](pay-as-you-go/): credit, automatic top-ups and what happens when it runs out.
 
-## My files
+## Drive
 
-- [My files: your private encrypted drive](my-files/): upload, folders, selecting, moving, the Trash.
-- [Share files from My files](share-from-my-files/): one link to one file or to many.
+- [Drive: your private encrypted storage](my-files/): upload, folders, selecting, moving, the Trash.
+- [Share files from your Drive](share-from-my-files/): one link to one file or to many.
 
 ## For developers
 
-- [API keys](api-keys/): let your own programs send links and use My files.
+- [API keys](api-keys/): let your own programs send links and use your Drive.
 - [The runedrop command-line program](command-line/): install, check its signature, first commands.
 
 ## Help

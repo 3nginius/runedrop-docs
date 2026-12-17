@@ -2,12 +2,12 @@
 title: API keys
 nav_order: 14
 permalink: /api-keys/
-description: "RuneDrop API keys let your own programs and scripts send encrypted links and use My files. Access levels, limits, how long keys work, and keeping them safe."
+description: "RuneDrop API keys let your own programs and scripts send encrypted links and use your Drive. Access levels, limits, how long keys work, and keeping them safe."
 ---
 {% assign f = site.data.facts %}
 # API keys
 
-On every [plan](../plans-and-pricing/), your own programs and scripts can use RuneDrop with an API key: send links, download them, and work with [My files](../my-files/). Files are encrypted on the computer the program runs on, as they are in the browser, so RuneDrop cannot open them.
+On every [plan](../plans-and-pricing/), your own programs and scripts can use RuneDrop with an API key: send links, download them, and work with your [Drive](../my-files/). Files are encrypted on the computer the program runs on, as they are in the browser, so RuneDrop cannot open them.
 
 ## Make a key
 
@@ -23,13 +23,13 @@ RuneDrop emails your account whenever a key is made.
 
 | Access | Allows |
 |:--|:--|
-| **Send links** | Send files as links, list and delete the links it sent. It can never read My files. |
-| **See and download My files** | List My files, read the names of files and folders, and download them. |
-| **Add, move and delete in My files** | Upload, make folders, move, rename, move to the Trash, delete and share. Includes seeing and downloading. |
+| **Send links** | Send files as links, list and delete the links it sent. It can never read your Drive. |
+| **See and download the files in your Drive** | List your Drive, read the names of files and folders, and download them. |
+| **Add, move and delete in your Drive** | Upload, make folders, move, rename, move to the Trash, delete and share. Includes seeing and downloading. |
 
 No key can ever change your password or recovery code, email address, plan or payments, other keys, or delete the account.
 
-A key that may see My files can open your files, like your password. Keep it somewhere only you can reach.
+A key that may see your Drive can open your files, like your password. Keep it somewhere only you can reach.
 
 ## Limits
 

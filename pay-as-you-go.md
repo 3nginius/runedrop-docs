@@ -7,7 +7,7 @@ description: "RuneDrop pay as you go: prepaid credit per TB a month, charged to 
 {% assign f = site.data.facts %}
 # Pay as you go
 
-Instead of a monthly plan, you can add credit and pay only for what you keep. Pay as you go has everything a plan has: kept transfers, {{ f.planSize }} at once, full-speed downloads, [My files](../my-files/) and [API keys](../api-keys/).
+Instead of a monthly plan, you can add credit and pay only for what you keep. Pay as you go has everything a plan has: kept transfers, {{ f.planSize }} at once, full-speed downloads, [Drive](../my-files/) and [API keys](../api-keys/).
 
 ## How it is charged
 
@@ -42,4 +42,4 @@ Keeping files during those days is still charged, as a debt that credit you add 
 ## Related
 
 - [Plans and pricing](../plans-and-pricing/)
-- [My files](../my-files/)
+- [Drive](../my-files/)

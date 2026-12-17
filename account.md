@@ -6,7 +6,7 @@ description: "Create a free RuneDrop account with an email address or Google. Wh
 ---
 # Your RuneDrop account
 
-An account is optional and free. It remembers the links you send, sealed with a key that only you hold, so you can copy or delete them later from any device. A [plan](../plans-and-pricing/) adds [My files](../my-files/), kept transfers and [API keys](../api-keys/).
+An account is optional and free. It remembers the links you send, sealed with a key that only you hold, so you can copy or delete them later from any device. A [plan](../plans-and-pricing/) adds [Drive](../my-files/), kept transfers and [API keys](../api-keys/).
 
 ## Create an account
 
@@ -22,9 +22,9 @@ Choose **Continue with Google**. Google tells RuneDrop your email address and no
 
 ## What your account remembers
 
-- The links you send while signed in, listed in [My files](../my-files/) under **Kept links** and **Temporary links**.
+- The links you send while signed in, listed in [Drive](../my-files/) under **Kept links** and **Temporary links**.
 - Fingerprints of the files you download, so you are told before you fetch the same file twice. Only a fingerprint and a date, never a name or a link.
-- On a plan: your files and folders in My files, and your share links.
+- On a plan: your files and folders in your Drive, and your share links.
 
 All of it is sealed in your browser before it is saved. With a password account, RuneDrop has no key to it.
 

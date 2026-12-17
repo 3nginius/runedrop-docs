@@ -28,7 +28,7 @@ The recipient needs no account and no app: the link opens in a current version o
 ## After sending
 
 - **Delete now**, on the page that shows the link, deletes the transfer at once. The link then answers "not found".
-- Signed in to an [account](../account/), every link you send is saved and listed in [My files](../my-files/), under **Kept links** or **Temporary links**, to copy or delete later from any device.
+- Signed in to an [account](../account/), every link you send is saved and listed in [Drive](../my-files/), under **Kept links** or **Temporary links**, to copy or delete later from any device.
 - If you choose files you already sent and their link still works, RuneDrop says **You already sent these files** and offers that link again, so nothing is uploaded twice. **Upload again anyway** makes a new link.
 
 ## Limits at a glance

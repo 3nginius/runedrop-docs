@@ -7,7 +7,7 @@ description: "RuneDrop plans compared: Free, Basic, Ultimate and Pay as you go. 
 {% assign f = site.data.facts %}
 # Plans and pricing
 
-Sending is free. A plan keeps files until you delete them, sends more at once, brings slowed downloads to full speed and adds [My files](../my-files/) and [API keys](../api-keys/). Every plan is end-to-end encrypted in the same way.
+Sending is free. A plan keeps files until you delete them, sends more at once, brings slowed downloads to full speed and adds [Drive](../my-files/) and [API keys](../api-keys/). Every plan is end-to-end encrypted in the same way.
 
 ## Compare the plans
 
@@ -19,7 +19,7 @@ Sending is free. A plan keeps files until you delete them, sends more at once, b
 | Files last | {{ f.idleDays }} days after the last download, or a time you choose | Until you delete them | Until you delete them | While there is credit |
 | Downloads | {{ f.fastPerDay }} a day at full speed, then slower | {{ f.freeTimes }}× what you store, each month | {{ f.freeTimes }}× what you store, each month | {{ f.freeTimes }}× what you keep, then {{ f.creditDownloads }} per TB |
 | Your own downloads | Slowed after {{ f.fastPerDay }} a day | Full speed | Full speed | Full speed |
-| My files and API keys | No | Yes | Yes | Yes |
+| Drive and API keys | No | Yes | Yes | Yes |
 
 Prices are in US dollars and do not include tax; where tax is due, it is added before you pay. Live prices are on [runedrop.app/plans](https://runedrop.app/plans/).
 

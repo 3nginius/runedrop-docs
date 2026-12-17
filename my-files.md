@@ -1,13 +1,13 @@
 ---
-title: "My files: your private encrypted drive"
+title: "Drive: your private encrypted storage"
 nav_order: 12
 permalink: /my-files/
-description: "My files is RuneDrop's private, end-to-end encrypted drive on every plan: upload files and folders, organise, select, move, search, preview and restore from the Trash."
+description: "Drive is RuneDrop's private, end-to-end encrypted storage on every plan: upload files and folders, organise, select, move, search, preview and restore from the Trash."
 ---
 {% assign f = site.data.facts %}
-# My files: your private encrypted drive
+# Drive: your private encrypted storage
 
-My files comes with every [plan](../plans-and-pricing/). What you put there has no public link, never expires and opens only for you. Your files, their names and your folders are encrypted on your device with AES-256-GCM before anything is uploaded; RuneDrop stores only sealed data.
+Drive comes with every [plan](../plans-and-pricing/). What you put there has no public link, never expires and opens only for you. Your files, their names and your folders are encrypted on your device with AES-256-GCM before anything is uploaded; RuneDrop stores only sealed data.
 
 Open it at [runedrop.app/files](https://runedrop.app/files/). If it asks, unlock it with your password or [recovery code](../recovery-code-and-passwords/).
 
@@ -36,7 +36,7 @@ Right-click a file or a folder for its menu:
 | **Download** | Saves it, decrypted on your device |
 | **Rename** | A new name; names cannot have `/`, `\` or `:` in them |
 | **Move to…** | Into another folder |
-| **Share a link…** | A link to a copy: see [Share files from My files](../share-from-my-files/) |
+| **Share a link…** | A link to a copy: see [Share files from your Drive](../share-from-my-files/) |
 | **Details** | Type, size, space it takes, when it was added and changed, its folder and share links |
 | **Move to trash** | Into the Trash for {{ f.trashDays }} days |
 
@@ -73,7 +73,7 @@ Drag files onto a folder, or use **Move to…** and **Move here**. A folder cann
 ## Trash and undo
 
 - **Move to trash** keeps a file or folder for **{{ f.trashDays }} days**, then deletes it for good. Until then it still counts toward your storage.
-- **Restore** brings it back to its folder, or to the top of My files if that folder is gone.
+- **Restore** brings it back to its folder, or to the top of your Drive if that folder is gone.
 - After a move or a trip to the Trash, **Undo** shows for 10 seconds.
 - **Delete for good** and **Empty trash** cannot be undone, by you or by RuneDrop.
 
@@ -96,6 +96,6 @@ You can still download your files for {{ f.afterPlan }} days, one by one or all 
 
 ## Related
 
-- [Share files from My files](../share-from-my-files/)
+- [Share files from your Drive](../share-from-my-files/)
 - [Plans and pricing](../plans-and-pricing/)
-- [API keys](../api-keys/), to use My files from your own programs
+- [API keys](../api-keys/), to use your Drive from your own programs

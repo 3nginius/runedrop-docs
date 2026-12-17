@@ -22,9 +22,9 @@ RuneDrop encrypts files in your browser before they are uploaded and gives you a
 - [Plans and pricing](https://docs.runedrop.app/plans-and-pricing/)
 - [Pay as you go](https://docs.runedrop.app/pay-as-you-go/)
 
-**My files**
-- [My files: your private encrypted drive](https://docs.runedrop.app/my-files/)
-- [Share files from My files](https://docs.runedrop.app/share-from-my-files/)
+**Drive**
+- [Drive: your private encrypted storage](https://docs.runedrop.app/my-files/)
+- [Share files from your Drive](https://docs.runedrop.app/share-from-my-files/)
 
 **For developers**
 - [API keys](https://docs.runedrop.app/api-keys/)
