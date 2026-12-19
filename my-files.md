@@ -20,6 +20,14 @@ Open it at [runedrop.app/files](https://runedrop.app/files/). If it asks, unlock
 
 **Uploads and downloads** shows each file's progress, speed and time left. Keep the tab open until it is done. A file that is already in the folder is skipped, with **Upload anyway** to add it again.
 
+## Move about
+
+- **The folders at the side.** Every folder is listed under **Drive**. The small arrow before a folder unfolds the folders inside it, and the list opens by itself along the way to the folder you are in.
+- **The path.** Inside a folder, the folders above it stand in front of its name, each as a button: click one to go there.
+- **The back arrow** before the path opens the folder above. **Alt+↑** (⌥+↑ on a Mac) does the same.
+
+On a phone the path is a strip above the folder's name, and the folders at the side are not shown.
+
 ## Open, download and preview
 
 - **Click** a file to open it: a video plays, a picture or a text file shows, a folder opens, and any other file shows its details, with **Download** and **Share a link**.
@@ -53,7 +61,7 @@ Then right-click the selection to download, move, share or trash it all at once.
 
 ## Move
 
-Drag files onto a folder, or use **Move to…** and **Move here**. A folder cannot be moved into itself.
+Drag files onto a folder: in the list, in the path or at the side. Dropped on the back arrow, they go one folder up. Or use **Move to…** and **Move here**. A folder cannot be moved into itself.
 
 ## Keyboard
 
@@ -62,6 +70,7 @@ Drag files onto a folder, or use **Move to…** and **Move here**. A folder cann
 | Delete (⌘+Backspace on a Mac) | Moves the selection to the Trash |
 | F2 | Renames the selected file |
 | Ctrl+A / ⌘+A | Selects everything here |
+| Alt+↑ (⌥+↑ on a Mac) | Opens the folder above |
 | Esc | Clears the selection, or closes a menu |
 
 ## Find things

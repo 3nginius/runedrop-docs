@@ -30,6 +30,14 @@ Your browser notes a fingerprint and a date for every file it downloads from Run
 
 To stop it, turn off **Remember on this device what I download** on any download page, or press **Forget my downloads**. On the account page, **Forget them all** wipes the list everywhere.
 
+## Pass the link on
+
+**Share**, under the download buttons, shows the link as a QR code: point a phone's camera at it and the link opens there. The same window copies the link, saves the code as a picture, and sends the link by email or through your device's own sharing. The code is made in your browser, so the link is not sent anywhere to make it.
+
+Anyone who has the link or the code can open the files. On a link with a password, **Share** shows once the password is entered, and whoever gets the link or the code needs the password too.
+
+QR Code is a registered trademark of DENSO WAVE INCORPORATED.
+
 ## Open files without downloading
 
 Pictures, videos and text files can be viewed, watched or read in the page: see [View pictures, watch videos and read text](../view-pictures-videos-and-text/).
