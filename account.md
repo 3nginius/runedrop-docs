@@ -41,11 +41,44 @@ If you would rather RuneDrop could not, [turn on a recovery code](../recovery-co
 | **Change password** | Needs your current password. Your other browsers are logged out. |
 | **Recovery code** | A second way to open your account. Off unless you turn it on. See [Recovery code and forgotten passwords](../recovery-code-and-passwords/). |
 | **Lock my files when the page is reloaded** | Off unless you turn it on. Turned on, reloading the page locks your files as closing the tab does, and you unlock them with your password to go on. |
+| **Code by email at sign-in** | Off unless you turn it on. Turned on, signing in with your password from a browser the account doesn't know also takes a code we mail you. See [A code by email at sign-in](#a-code-by-email-at-sign-in). |
+| **Ask for my password before files are deleted for good** | Off unless you turn it on. Turned on, your [Drive](../my-files/) deletes files for good only after you enter your password, so a browser left open cannot. An account that signs in with Google is asked to sign in again instead. |
 | **Files you downloaded** | How many downloads are remembered, and **Forget them all**. |
 | **Your plan** | Buy, change or cancel a plan, add credit. See [Plans and pricing](../plans-and-pricing/). |
 | **API keys** | Keys for your own programs, on a plan. See [API keys](../api-keys/). |
 | **Log out** | Ends the session in this browser. |
 | **Delete account** | Removes the account and everything it remembers at once. Transfers kept on a plan are deleted with it; other transfers stay until they end. A paid plan ends with the account, and is not paid back. |
+
+## A code by email at sign-in
+
+A second step for signing in, for accounts with a password. With it on, the right password is not enough in a browser your account doesn't know: RuneDrop mails you an 8-digit code, and you are signed in only once you enter it. Someone who has only your password stays out, and the mail tells you that your password was used.
+
+It is off unless you turn it on. An account that signs in with Google is not asked for a code.
+
+**Turn it on**
+
+1. On the [account page](https://runedrop.app/account/), under **Security**, open **Code by email at sign-in** and press **Send me a code**.
+2. Enter the code we mail you and press **Turn on**. This first code makes sure our mail reaches you before signing in depends on it.
+
+The browser you turn it on in is not asked for a code, as if you had ticked **Don't ask for a code in this browser again** there. Browsers that are signed in stay signed in.
+
+**Sign in with a code**
+
+1. Log in with your email address and password as usual.
+2. Enter the code we mail you, in the same tab. It works for 30 minutes.
+
+- **Send a new code** mails another one. Only the newest code works.
+- **Don't ask for a code in this browser again** lets that browser sign in with the password alone, for 90 days after your last sign-in there. Leave it unticked on a shared computer.
+
+**Turn it off**
+
+Under the same setting, enter your password and press **Turn off**. RuneDrop mails you whenever the codes are turned on or off.
+
+**Good to know**
+
+- You need to be able to read your mail to sign in from a new browser. If you lose the mailbox, turn the codes off from a browser that is still signed in, or from one you told not to ask again.
+- A new password makes your other browsers ask for a code again.
+- The code keeps out someone who has your password. It does not keep out someone who can also read your mail, so protect your mailbox as well.
 
 ## Unlocking
 

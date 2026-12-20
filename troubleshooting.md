@@ -54,6 +54,15 @@ The key is only in the browser where you made the account, or in your recovery c
 **I forgot my password.**
 Choose **Forgot your password?** on the log in screen. See [Recovery code and forgotten passwords](../recovery-code-and-passwords/).
 
+**The code for signing in does not arrive.**
+Look in your spam folder, then choose **Send a new code**. Only the newest code works, and it has to be entered in the tab that asked for it. Only a few codes are mailed in an hour: if the page asks you to wait, try again later.
+
+**I am asked for a code every time I log in.**
+Your account has **Code by email at sign-in** turned on. Tick **Don't ask for a code in this browser again** when you enter the code. A private window, or a browser that clears its cookies, is asked every time.
+
+**Drive asks for my password before it deletes files.**
+Your account has **Ask for my password before files are deleted for good** turned on. An account that signs in with Google is asked to sign in again instead. You can turn it off on the [account page](../account/).
+
 **The page says my account was changed from another browser or tab.**
 Your password, recovery code or vault changed elsewhere. Enter your password to open it again.
 

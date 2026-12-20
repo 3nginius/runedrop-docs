@@ -37,7 +37,7 @@ What happens to what your account remembers depends on what you still have:
 | A Google account whose key RuneDrop keeps | Your account keeps everything, and from then on your password opens it. |
 | None of these | Nobody can open what your account remembered, RuneDrop included. The account starts over empty. Transfers you sent stay available until they end. |
 
-Your other browsers are logged out when the new password is set.
+Your other browsers are logged out when the new password is set. If your account asks for a [code by email at sign-in](../account/#a-code-by-email-at-sign-in), it goes on asking, and every browser you told not to ask again is asked once more.
 
 ## An account that starts over
 
