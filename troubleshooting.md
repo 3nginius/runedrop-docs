@@ -69,6 +69,9 @@ A code lasts 30 seconds, so enter the one the app shows now. Check that your pho
 **I do not have my phone.**
 Enter one of your backup codes in place of the code. Each works once. See [An authenticator app at sign-in](../account/#an-authenticator-app-at-sign-in).
 
+**I have lost my phone and my backup codes.**
+Write to us through the [contact form](https://runedrop.app/report/) and choose **Something else**. We can turn the authenticator off for you once we are sure the account is yours, which takes a few days. Browsers where you are still signed in keep working in the meantime.
+
 **Drive asks for my password before it deletes files.**
 Your account has **Ask for my password before files are deleted for good** turned on. An account that signs in with Google is asked to sign in again instead. You can turn it off on the [account page](../account/).
 

@@ -115,7 +115,8 @@ Under the same setting, press **Turn off** and enter a code from the app or a ba
 
 **Good to know**
 
-- Keep the backup codes. Without the phone and without a backup code you cannot sign in from a new browser, and the setting cannot be turned off.
+- Keep the backup codes. Without the phone and without a backup code you cannot sign in from a new browser, and you cannot turn the setting off yourself.
+- If you have lost both, write to us through the [contact form](https://runedrop.app/report/) and choose **Something else**. We can turn the authenticator off for you once we are sure the account is yours. That takes a few days, and a message from your email address is not enough on its own, because the authenticator is there to keep out someone who has your Google account. You are told by mail when it is done.
 - If your account has a password as well, signing in with the password asks for the code from the app too, and so does setting a new password by mail. No code is mailed then.
 - The code keeps out someone who has your Google account. It does not keep out someone who also has your unlocked phone or one of your backup codes.
 
