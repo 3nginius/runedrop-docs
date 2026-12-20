@@ -30,9 +30,9 @@ All of it is sealed in your browser before it is saved. With a password account,
 
 ## Accounts that sign in with Google
 
-An account that signs in with Google has no password to make a key from. So that it still opens wherever you sign in, RuneDrop keeps a copy of its key by default. With that copy RuneDrop could read the list of links, and a link opens its files.
+An account that signs in with Google has no password to make a key from. So that it still opens wherever you sign in, RuneDrop keeps a copy of its key by default.
 
-If you would rather RuneDrop could not, [turn on a recovery code](../recovery-code-and-passwords/): RuneDrop then deletes its copy, and your account opens with the code, or in a browser where you chose **Remember this device**. Turning the code off again lets RuneDrop keep the key once more.
+If you would rather hold the only key, [turn on a recovery code](../recovery-code-and-passwords/): RuneDrop then deletes its copy, and your account opens with the code, or in a browser where you chose **Remember this device**. Turning the code off again lets RuneDrop keep the key once more.
 
 ## Account settings
 

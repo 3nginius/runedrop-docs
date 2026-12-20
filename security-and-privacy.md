@@ -36,7 +36,7 @@ The code that handles keys is written in Rust and runs in your browser as WebAss
 
 RuneDrop says plainly where "we cannot open it" does not hold:
 
-1. **An account that signs in with Google and has no recovery code.** RuneDrop keeps a copy of its key so it opens wherever you sign in, and could therefore read its list of links. [Turning on a recovery code](../recovery-code-and-passwords/) ends that.
+1. **An account that signs in with Google and has no recovery code.** RuneDrop keeps a copy of its key so it opens wherever you sign in. [Turning on a recovery code](../recovery-code-and-passwords/) ends that.
 2. **A report.** Whoever has a link can send it to RuneDrop whole, so that a person can check what it leads to.
 
 ## What encryption cannot do
