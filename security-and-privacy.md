@@ -48,9 +48,10 @@ RuneDrop says plainly where "we cannot open it" does not hold:
 
 ## Extra protection for your account
 
-Two settings on the [account page](../account/) add to that. Both are off unless you turn them on.
+Three settings on the [account page](../account/) add to that. All are off unless you turn them on.
 
 - **Code by email at sign-in.** Signing in with your password from a browser the account doesn't know also takes a code we mail you, so someone who has only your password stays out. See [A code by email at sign-in](../account/#a-code-by-email-at-sign-in).
+- **Authenticator app at sign-in.** For an account that signs in with Google: signing in from a browser the account doesn't know also takes a code from an authenticator app on your phone, so someone who gets into your Google account stays out. See [An authenticator app at sign-in](../account/#an-authenticator-app-at-sign-in).
 - **Ask for my password before files are deleted for good.** Your [Drive](../my-files/) deletes files for good only after you enter your password, so a browser left open cannot.
 
 ## Privacy

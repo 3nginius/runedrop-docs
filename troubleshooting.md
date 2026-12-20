@@ -60,6 +60,15 @@ Look in your spam folder, then choose **Send a new code**. Only the newest code 
 **I am asked for a code every time I log in.**
 Your account has **Code by email at sign-in** turned on. Tick **Don't ask for a code in this browser again** when you enter the code. A private window, or a browser that clears its cookies, is asked every time.
 
+**I am asked for a code from an app when I sign in.**
+Your account has **Authenticator app at sign-in** turned on. Open the authenticator app on your phone and enter the 6-digit code it shows for RuneDrop. Tick **Don't ask for a code in this browser again** if the browser is yours.
+
+**The code from my authenticator app is refused.**
+A code lasts 30 seconds, so enter the one the app shows now. Check that your phone sets its clock automatically: a clock that is off makes wrong codes. After five wrong codes in a row the app's codes are not accepted for a while, and a backup code still works.
+
+**I do not have my phone.**
+Enter one of your backup codes in place of the code. Each works once. See [An authenticator app at sign-in](../account/#an-authenticator-app-at-sign-in).
+
 **Drive asks for my password before it deletes files.**
 Your account has **Ask for my password before files are deleted for good** turned on. An account that signs in with Google is asked to sign in again instead. You can turn it off on the [account page](../account/).
 

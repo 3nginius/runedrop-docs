@@ -89,7 +89,7 @@ Drag files onto a folder: in the list, in the path or at the side. Dropped on th
 
 ## A suggestion at the top
 
-Once your Drive holds a file, it may suggest one thing that makes it more secure: for an account with a password, a [code by email at sign-in](../account/#a-code-by-email-at-sign-in). **Not now** closes it in that browser until you log out.
+Once your Drive holds a file, it may suggest one thing that makes it more secure: for an account with a password, a [code by email at sign-in](../account/#a-code-by-email-at-sign-in), and for an account that signs in with Google, an [authenticator app](../account/#an-authenticator-app-at-sign-in). **Not now** closes it in that browser until you log out.
 
 ## Links you sent
 
