@@ -3,7 +3,7 @@ title: View pictures, watch videos and read text in the browser
 nav_order: 6
 permalink: /view-pictures-videos-and-text/
 redirect_from: /watch-videos-and-read-text/
-description: "View pictures, watch videos and read text files from a RuneDrop link or your Drive without downloading them first, decrypted on your device."
+description: "View pictures, watch videos with subtitles and read text files from a RuneDrop link or your Drive without downloading them first, decrypted on your device."
 ---
 {% assign f = site.data.facts %}
 # View pictures, watch videos and read text in the browser
@@ -29,11 +29,25 @@ Press **Watch** beside a video. RuneDrop's own player decrypts the video as it p
 - play and pause, a position bar and the time,
 - volume and mute,
 - playback speed,
+- subtitles,
 - picture in picture and full screen.
 
 It offers MP4, M4V, MOV, WebM, OGV and MKV files. Whether a given video plays depends on the browser and the video's format. If the browser cannot play it, the page says so: download the video and open it in another app.
 
 Some private windows do not let pages play videos this way. The page then says **This browser does not let pages play videos this way**; download the video instead.
+
+### Subtitles and sound files
+
+Subtitles sent along with a video, as an `.srt` or `.vtt` file, turn on by themselves when they belong to it:
+
+- they are named like the video, as in `film.mp4` and `film.srt`, or `film.en.srt` with the language in the name, or
+- the video is the only one in its folder. Then the subtitles can have any name.
+
+They can also be in a folder beside the video called `Subs` or `Subtitles`. If there are several, those in the language of the page come first.
+
+Press **Subtitles** in the player, or the C key, to turn them off, choose another language, or open subtitles of your own with **Choose a file…**. Your file is read on your device and is not uploaded.
+
+A sound file named like the video, as in `film.mp4` and `film.m4a`, can play in place of the video's own sound. Press **Subtitles and sound** and choose it under **Sound**. If the browser finds no sound in the video itself, the file plays without being chosen.
 
 ## Read a text file
 
