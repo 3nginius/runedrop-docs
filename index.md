@@ -37,6 +37,7 @@ These guides explain every feature, one question at a time.
 
 - [Drive: your private encrypted storage](my-files/): upload, folders, selecting, moving, the Trash.
 - [Share files from your Drive](share-from-my-files/): one link to one file or to many.
+- [Save files from a link to your Drive](save-to-drive/): keep what somebody shared, with nothing to download first.
 
 ## For developers
 

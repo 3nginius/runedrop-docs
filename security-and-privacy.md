@@ -1,6 +1,6 @@
 ---
 title: Security and privacy
-nav_order: 16
+nav_order: 17
 permalink: /security-and-privacy/
 description: "Is RuneDrop safe? How its end-to-end encryption works, what RuneDrop can and cannot see, where files are stored, and the two exceptions it is open about."
 ---
@@ -29,21 +29,21 @@ The code that handles keys is written in Rust and runs in your browser as WebAss
 | Your files, sealed | The key, or any password you set |
 | How large a transfer is, when it ends, how often it was downloaded | File names, types or contents in a readable form |
 | The sealed list of file names | Who downloaded a transfer |
-| For a transfer kept on a plan: which account keeps it | A log of ordinary visits |
+| For a transfer kept on a plan: which account keeps it. For a file [saved from a link](../save-to-drive/): which accounts keep it | A log of ordinary visits |
 | With an account: your email address | Your card details, which stay with the payment company |
 
 ## The two exceptions
 
 RuneDrop says plainly where "we cannot open it" does not hold:
 
-1. **An account that signs in with Google and has no recovery code.** RuneDrop keeps a copy of its key so it opens wherever you sign in. [Turning on a recovery code](../recovery-code-and-passwords/) ends that.
+1. **An account that signs in with Google and has no recovery code.** RuneDrop keeps a copy of the key to what is saved in it, links and files, so it opens wherever you sign in. [Turning on a recovery code](../recovery-code-and-passwords/) ends that.
 2. **A report.** Whoever has a link can send it to RuneDrop whole, so that a person can check what it leads to.
 
 ## What encryption cannot do
 
 - Anyone who has the whole link can open the files. Share it only with the people it is for, and add a password or a download limit when the channel is not private.
 - A device that is already compromised can read files before they are sealed or after they are opened.
-- Once someone has downloaded a file, their copy is theirs.
+- Once someone has downloaded a file, or saved it to their Drive, it is theirs to keep.
 - A lost link cannot be recovered, by anyone.
 
 ## Extra protection for your account

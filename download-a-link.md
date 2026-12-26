@@ -30,6 +30,10 @@ Your browser notes a fingerprint and a date for every file it downloads from Run
 
 To stop it, turn off **Remember on this device what I download** on any download page, or press **Forget my downloads**. On the account page, **Forget them all** wipes the list everywhere.
 
+## Keep the files in your own Drive
+
+If the page has a **Save to Drive** button, the files can go straight into your Drive, with nothing to download first: see [Save files from a link to your Drive](../save-to-drive/).
+
 ## Pass the link on
 
 **Share**, under the download buttons, shows the link as a QR code: point a phone's camera at it and the link opens there. The same window copies the link, saves the code as a picture, and sends the link by email or through your device's own sharing. The code is made in your browser, so the link is not sent anywhere to make it.
@@ -44,5 +48,6 @@ Pictures, videos and text files can be viewed, watched or read in the page: see 
 
 ## Related
 
+- [Save files from a link to your Drive](../save-to-drive/)
 - [Download speed](../download-speed/)
 - [Troubleshooting](../troubleshooting/)

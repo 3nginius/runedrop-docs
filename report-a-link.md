@@ -1,6 +1,6 @@
 ---
 title: Report a link or contact us
-nav_order: 18
+nav_order: 19
 permalink: /report-a-link/
 description: "How to report a RuneDrop link for illegal content or copyright, send a counter-notice, or ask about your data. What a complete report contains and what happens next."
 ---
@@ -39,7 +39,8 @@ Never send the pictures or files themselves. Sending the form does not delete an
 1. RuneDrop checks that the report is complete.
 2. The link is blocked or removed: it stops working at once, and the sealed files are deleted or kept as evidence where nobody can download them.
 3. You are told what was decided, at the address you gave.
-4. Someone whose transfer was blocked or removed by mistake can send a counter-notice with the same form.
+4. If an account keeps the files on a plan, or [saved them](../save-to-drive/) from the link, RuneDrop writes to it, unless the law forbids it.
+5. Someone whose transfer was blocked or removed by mistake can send a counter-notice with the same form.
 
 A report that is knowingly false can make its sender liable for the damage it causes.
 

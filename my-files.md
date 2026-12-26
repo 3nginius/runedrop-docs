@@ -7,7 +7,7 @@ description: "Drive is RuneDrop's private, end-to-end encrypted storage on every
 {% assign f = site.data.facts %}
 # Drive: your private encrypted storage
 
-Drive comes with every [plan](../plans-and-pricing/). What you put there has no public link, never expires and opens only for you. Your files, their names and your folders are encrypted on your device with AES-256-GCM before anything is uploaded; RuneDrop stores only sealed data.
+Drive comes with every [plan](../plans-and-pricing/). What you put there is encrypted on your device and never expires, and no link leads to it unless you make one. Your files, their names and your folders are encrypted on your device with AES-256-GCM before anything is uploaded; RuneDrop stores only sealed data.
 
 Open it at [runedrop.app/files](https://runedrop.app/files/). If it asks, unlock it with your password or [recovery code](../recovery-code-and-passwords/).
 
@@ -84,7 +84,7 @@ Drag files onto a folder: in the list, in the path or at the side. Dropped on th
 - **Move to trash** keeps a file or folder for **{{ f.trashDays }} days**, then deletes it for good. Until then it still counts toward your storage.
 - **Restore** brings it back to its folder, or to the top of your Drive if that folder is gone.
 - After a move or a trip to the Trash, **Undo** shows for 10 seconds.
-- **Delete for good** and **Empty trash** cannot be undone, by you or by RuneDrop.
+- **Delete for good** and **Empty trash** cannot be undone, by you or by RuneDrop. Whoever [saved a file](../save-to-drive/) from a link of yours keeps it.
 - If you turned on **Ask for my password before files are deleted for good** on the [account page](../account/), both ask for your password first. An account that signs in with Google is asked to sign in again if its last sign-in was more than ten minutes ago. Moving files to the Trash asks for nothing.
 
 ## A suggestion at the top
@@ -111,5 +111,6 @@ You can still download your files for {{ f.afterPlan }} days, one by one or all 
 ## Related
 
 - [Share files from your Drive](../share-from-my-files/)
+- [Save files from a link to your Drive](../save-to-drive/)
 - [Plans and pricing](../plans-and-pricing/)
 - [API keys](../api-keys/), to use your Drive from your own programs

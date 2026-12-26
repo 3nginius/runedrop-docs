@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting
-nav_order: 17
+nav_order: 18
 permalink: /troubleshooting/
 description: "Fix common RuneDrop problems: a link that is not right or shows nothing, a stopped download, a video that will not play, a transfer on hold, a locked account."
 ---
@@ -80,6 +80,9 @@ Your password, recovery code or vault changed elsewhere. Enter your password to 
 
 **Drive says there is no room.**
 Your plan's storage is full. Delete something, empty the Trash, or move to a larger plan.
+
+**A link has no Save to Drive button.**
+The sender turned saving off, or the link is of a kind that cannot be saved from: see [Which files can be saved](../save-to-drive/#which-files-can-be-saved). You can still download the files.
 
 **Too many attempts.**
 Logging in and codes are limited to stop guessing. Wait for the time the page shows.

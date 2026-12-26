@@ -34,7 +34,7 @@ To keep a transfer, choose **Never: kept on your plan** under **Delete after** w
 
 ## How downloads are counted
 
-Every download of a transfer you keep counts with its full size, whoever downloads it. Each month you can download {{ f.freeTimes }} times what you keep: up to {{ f.basicDownloadsFull }} on Basic and {{ f.ultimateDownloadsFull }} on Ultimate. However little you keep, it is never less than {{ f.basicDownloads }} on Basic and {{ f.ultimateDownloads }} on Ultimate. A month means the last {{ f.downloadsWindow }} days, and the allowance grows day by day with what you keep.
+Every download of a transfer you keep counts with its full size, whoever downloads it. Each month you can download {{ f.freeTimes }} times what you uploaded and keep: up to {{ f.basicDownloadsFull }} on Basic and {{ f.ultimateDownloadsFull }} on Ultimate. However little you keep, it is never less than {{ f.basicDownloads }} on Basic and {{ f.ultimateDownloads }} on Ultimate. A month means the last {{ f.downloadsWindow }} days, and the allowance grows day by day with what you keep. Files you [saved from a link](../save-to-drive/) take up storage and do not add to it.
 
 When the downloads are used up, whoever opens the link is asked to try again later. Nothing is deleted, and you are not charged more.
 

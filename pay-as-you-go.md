@@ -12,7 +12,7 @@ Instead of a monthly plan, you can add credit and pay only for what you keep. Pa
 ## How it is charged
 
 - What you keep costs **{{ f.creditStorage }} per TB a month**, taken from your credit as it is kept, worked out to the second.
-- Downloads are included up to **{{ f.freeTimes }} times what you keep** on average. Past that they cost **{{ f.creditDownloads }} per TB**.
+- Downloads are included up to **{{ f.freeTimes }} times what you uploaded and keep** on average. Past that they cost **{{ f.creditDownloads }} per TB**.
 - Nothing is charged while you keep nothing.
 - New files can be kept while your credit covers a month of everything you keep.
 

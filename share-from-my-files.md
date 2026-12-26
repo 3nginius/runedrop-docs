@@ -14,7 +14,8 @@ A share link lets someone download a copy of files from your [Drive](../my-files
 2. Choose how long the link works: **1 day**, **7 days**, **30 days** or **Until I stop it**.
 3. Choose a download limit, or **No limit**.
 4. Add a password if you want one, and send it by another route than the link.
-5. Press **Create link**, then **Copy**.
+5. Leave **Others can save it to their own Drive** ticked, or untick it. With a download limit, the link cannot be saved from.
+6. Press **Create link**, then **Copy**.
 
 The link opens like any RuneDrop link: no account or app is needed, and the files are decrypted on the recipient's device. Several files can be downloaded one by one or as a .zip, and videos and text files can be [watched or read](../watch-videos-and-read-text/) in the page.
 
@@ -23,7 +24,7 @@ The link opens like any RuneDrop link: no account or app is needed, and the file
 **Shared links**, in the side list of your Drive, shows every share link with its files, when it ends and how often it was downloaded.
 
 - **Copy** copies the link again.
-- **Stop the link** ends it for everyone. The files stay in your Drive.
+- **Stop the link** ends it for everyone. The files stay in your Drive, and with whoever [saved them](../save-to-drive/) to theirs.
 - Putting a shared file in the Trash stops its link too.
 - **Details** on a file shows how many share links it has.
 
@@ -38,5 +39,6 @@ The link opens like any RuneDrop link: no account or app is needed, and the file
 
 ## Related
 
+- [Save files from a link to your Drive](../save-to-drive/)
 - [Drive](../my-files/)
 - [Password-protected links](../password-protected-links/)
