@@ -34,7 +34,7 @@ The sealed files are removed from storage and the record of the transfer from th
 
 There are two exceptions:
 
-- A file that you let others [save to their own Drive](../save-to-drive/) stays with whoever saved it. For a file with a set time after which it is deleted, that is off unless you turn it on. With a download limit, nobody can save it.
+- A file that you let others [save to their own Drive](../save-to-drive/) stays with whoever saved it. For a file with a set time after which it is deleted, that is off unless you turn it on. With a download limit, nobody can save it to a Drive.
 - A transfer that was [reported](../report-a-link/) can be kept as evidence, sealed and out of reach.
 
 ## When a plan ends
