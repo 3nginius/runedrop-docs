@@ -4,6 +4,7 @@ nav_order: 14
 permalink: /save-to-drive/
 description: "Keep a file somebody shared with you in your own RuneDrop Drive, without downloading and uploading it again. Which links allow it, and what happens when the sender deletes theirs."
 ---
+{% assign f = site.data.facts %}
 # Save files from a link to your Drive
 
 When somebody sends you a RuneDrop link, you can put its files straight into your own [Drive](../my-files/). Nothing is downloaded and uploaded again, however large the files are.
@@ -18,7 +19,7 @@ You need an account with a [plan](../plans-and-pricing/) or [credit](../pay-as-y
 
 ## A saved file is yours to keep
 
-- It stays when the sender stops the link, deletes the file or closes their account.
+- It stays when the link ends, and when the sender stops the link, deletes the file or closes their account.
 - You can rename it, move it and share it with a link of your own, like a file you uploaded.
 - It counts toward your storage with its full size, and does not add to the downloads your plan includes.
 - The sender is not told who saved it. Their link's count of downloads goes up by one.
@@ -29,17 +30,21 @@ You need an account with a [plan](../plans-and-pricing/) or [credit](../pay-as-y
 | Link | Can be saved |
 |:--|:--|
 | Files shared from a Drive | Yes, unless the sender turned it off |
-| One file sent from the home page and kept on a plan or credit | Yes, unless the sender turned it off |
+| One file sent from the home page, kept on a plan or credit or deleted {{ f.idleDays }} days after its last download | Yes, unless the sender turned it off |
+| One file sent from the home page with a set time after which it is deleted | Only if the sender turned it on |
 | Several files sent together from the home page | No |
-| A transfer that expires | No |
 | A link with a download limit | No |
-| A link made before RuneDrop had this button | No |
+| A link made before saving was possible for its kind | No |
 
 Where saving is not possible, the page has no **Save to Drive** button. You can still download the files.
+
+From links that expire, an account can save up to 25 GB a day.
 
 ## Turn it off for your own links
 
 **Others can save it to their own Drive** is on when you make a link. Untick it, and the link only lets people download. What somebody saved before stays with them.
+
+It is off when you send a file with a set time after which it is deleted, because what somebody saves stays after that time. Tick it if you want to allow it all the same.
 
 A person who may download a file can always upload it again, so turning this off does not keep a file from being passed on.
 
