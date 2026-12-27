@@ -30,9 +30,9 @@ You need an account with a [plan](../plans-and-pricing/) or [credit](../pay-as-y
 | Link | Can be saved |
 |:--|:--|
 | Files shared from a Drive | Yes, unless the sender turned it off |
-| One file sent from the home page, kept on a plan or credit or deleted {{ f.idleDays }} days after its last download | Yes, unless the sender turned it off |
-| One file sent from the home page with a set time after which it is deleted | Only if the sender turned it on |
-| Several files sent together from the home page | No |
+| Files sent from the home page, kept on a plan or credit or deleted {{ f.idleDays }} days after their last download | Yes, unless the sender turned it off |
+| Files sent from the home page with a set time after which they are deleted | Only if the sender turned it on |
+| Files sent with the `runedrop` program | No |
 | A link with a download limit | No |
 | A link made before saving was possible for its kind | No |
 
@@ -44,13 +44,13 @@ From links that expire, an account can save up to 25 GB a day.
 
 **Others can save it to their own Drive** is on when you make a link. Untick it, and the link only lets people download. What somebody saved before stays with them.
 
-It is off when you send a file with a set time after which it is deleted, because what somebody saves stays after that time. Tick it if you want to allow it all the same.
+It is off when you send files with a set time after which they are deleted, because what somebody saves stays after that time. Tick it if you want to allow it all the same.
 
 A person who may download a file can always upload it again, so turning this off does not keep a file from being passed on.
 
 ## How it stays encrypted
 
-RuneDrop keeps one sealed copy of the file, however many accounts saved it. Your browser takes the file's key from the link and seals it for your account, so saving a file does not hand its key to RuneDrop. The exception is an account that signs in with Google and has no recovery code: see [The two exceptions](../security-and-privacy/#the-two-exceptions).
+RuneDrop keeps one sealed copy of the file, however many accounts saved it. Your browser takes the file's key from the link and seals it for your account, so saving a file does not hand its key to RuneDrop. Files that others may save each have a key of their own, so a link to one of them opens only that one. The exception is an account that signs in with Google and has no recovery code: see [The two exceptions](../security-and-privacy/#the-two-exceptions).
 
 RuneDrop's records do show which accounts keep the same sealed file. The [privacy page](https://runedrop.app/privacy/#saved) lists what is stored.
 
