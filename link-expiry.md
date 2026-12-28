@@ -13,9 +13,17 @@ Every free RuneDrop transfer has an end. You choose it when you send, under **De
 
 | Choice | What it means |
 |:--|:--|
-| **{{ f.idleDays }} days without a download** (the default without a plan) | The transfer stays while it is downloaded. It is deleted {{ f.idleDays }} days after its last download, or {{ f.idleDays }} days after the upload if nobody downloads it. |
+| **{{ f.idleDays }} days without a download** (the default without a plan) | The transfer stays as long as people download it. It has {{ f.idleDays }} days from the upload, and each download keeps it for up to {{ f.idleDays }} days more. |
 | **1 hour, 1 day, 3 days or {{ f.days }} days** | Deleted at that time after the upload, however often it is downloaded. |
 | **Never: kept on your plan** (the default on a plan) | Kept until you delete it, for as long as your [plan](../plans-and-pricing/) is paid for. |
+
+## When a free file gets less time
+
+There is no longest age for a free file, and the download itself always works. A download keeps it for less than {{ f.idleDays }} more days in two cases: if the same connection has already kept a lot of free files going that day, or if the download looks like a program that only keeps the file alive.
+
+If we run short of room for free files, the ones that are downloaded least for their size and age are given one more day, and a download in that day can still keep them. That never happens in the first {{ f.idleDays }} days.
+
+The page of a link always shows the real date.
 
 ## Download limit
 
