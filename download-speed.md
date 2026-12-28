@@ -19,7 +19,7 @@ Each internet connection downloads **{{ f.fastPerDay }} a day at full speed**. A
 - Transfers you keep on your plan download at full speed **for everyone** who has their link.
 - When your plan's monthly downloads are used up, downloads of your kept transfers wait until there is room again: nothing is deleted and you are not charged more.
 
-Monthly downloads are {{ f.freeTimes }} times what you store, and never less than {{ f.basicDownloads }} on Basic and {{ f.ultimateDownloads }} on Ultimate. See [Plans and pricing](../plans-and-pricing/).
+Up to {{ f.basicDownloads }} a month can be downloaded on Basic, and up to {{ f.ultimateDownloads }} on Ultimate. See [Plans and pricing](../plans-and-pricing/).
 
 ## Paying as you go
 

@@ -17,7 +17,7 @@ Sending is free. A plan keeps files until you delete them, sends more at once, b
 | Storage | None | {{ f.basicStorage }} | {{ f.ultimateStorage }} | What your credit pays for |
 | One transfer | {{ f.size }} | {{ f.planSize }} | {{ f.planSize }} | {{ f.planSize }} |
 | Files last | {{ f.idleDays }} days after the last download, or a time you choose | Until you delete them | Until you delete them | While there is credit |
-| Downloads | {{ f.fastPerDay }} a day at full speed, then slower | {{ f.freeTimes }}× what you store, each month | {{ f.freeTimes }}× what you store, each month | {{ f.freeTimes }}× what you keep, then {{ f.creditDownloads }} per TB |
+| Downloads | {{ f.fastPerDay }} a day at full speed, then slower | {{ f.basicDownloads }} a month | {{ f.ultimateDownloads }} a month | {{ f.freeTimes }}× what you keep, then {{ f.creditDownloads }} per TB |
 | Your own downloads | Slowed after {{ f.fastPerDay }} a day | Full speed | Full speed | Full speed |
 | Drive and API keys | No | Yes | Yes | Yes |
 
@@ -34,7 +34,9 @@ To keep a transfer, choose **Never: kept on your plan** under **Delete after** w
 
 ## How downloads are counted
 
-Every download of a transfer you keep counts with its full size, whoever downloads it. Each month you can download {{ f.freeTimes }} times what you uploaded and keep: up to {{ f.basicDownloadsFull }} on Basic and {{ f.ultimateDownloadsFull }} on Ultimate. However little you keep, it is never less than {{ f.basicDownloads }} on Basic and {{ f.ultimateDownloads }} on Ultimate. A month means the last {{ f.downloadsWindow }} days, and the allowance grows day by day with what you keep. Files you [saved from a link](../save-to-drive/) take up storage and do not add to it.
+Every download of a file you keep counts with its full size, whoever downloads it. Each month up to {{ f.basicDownloads }} can be downloaded on Basic and up to {{ f.ultimateDownloads }} on Ultimate, however little or much you keep. A month means the last {{ f.downloadsWindow }} days.
+
+Files that were downloaded at least five times in the last 30 days are marked 🔥 Popular in your Drive. Only you see that; the page of a link shows it to nobody.
 
 When the downloads are used up, whoever opens the link is asked to try again later. Nothing is deleted, and you are not charged more.
 
