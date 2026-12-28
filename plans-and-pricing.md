@@ -34,7 +34,7 @@ To keep a transfer, choose **Never: kept on your plan** under **Delete after** w
 
 ## How downloads are counted
 
-Every download of a file you keep counts with its full size, whoever downloads it. Each month up to {{ f.basicDownloads }} can be downloaded on Basic and up to {{ f.ultimateDownloads }} on Ultimate, however little or much you keep. A month means the last {{ f.downloadsWindow }} days.
+Every download of a file you keep counts with its full size, whoever downloads it. Each month up to {{ f.basicDownloads }} can be downloaded on Basic and up to {{ f.ultimateDownloads }} on Ultimate, however little or much you keep. A month means the last {{ f.downloadsWindow }} days. If a file suddenly gets very popular, new downloads of it can pause for a while as we move it to storage with more room.
 
 Files that were downloaded at least five times in the last 30 days are marked 🔥 Popular in your Drive. Only you see that; the page of a link shows it to nobody.
 
