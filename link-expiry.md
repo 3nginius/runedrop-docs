@@ -19,7 +19,11 @@ Every free RuneDrop transfer has an end. You choose it when you send, under **De
 
 ## When a free file gets less time
 
-There is no longest age for a free file, and the download itself always works. A download keeps it for less than {{ f.idleDays }} more days in two cases: if the same connection has already kept a lot of free files going that day, or if the download looks like a program that only keeps the file alive.
+There is no longest age for a free file, and the download itself always works. A download keeps it for less than {{ f.idleDays }} more days in three cases:
+
+- the same connection has already kept a lot of free files going that day;
+- the download looks like a program that only keeps the file alive;
+- room is getting short, and the file is large and old and few people download it.
 
 If we run short of room for free files, the ones that are downloaded least for their size and age are given one more day, and a download in that day can still keep them. That never happens in the first {{ f.idleDays }} days.
 
