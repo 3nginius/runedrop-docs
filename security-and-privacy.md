@@ -29,6 +29,7 @@ The code that handles keys is written in Rust and runs in your browser as WebAss
 | Your files, sealed | The key, or any password you set |
 | How large a transfer is, when it ends, how often it was downloaded | File names, types or contents in a readable form |
 | The sealed list of file names | Who downloaded a transfer |
+| Sealed [previews](../view-pictures-videos-and-text/#previews-of-pictures-and-videos), about how many a transfer has, and which files in a Drive have one | What a preview shows |
 | For a transfer kept on a plan: which account keeps it. For a file [saved from a link](../save-to-drive/): which accounts keep it | A log of ordinary visits |
 | With an account: your email address | Your card details, which stay with the payment company |
 

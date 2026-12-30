@@ -13,7 +13,7 @@ RuneDrop sends files too large for email. Free, with no account, a transfer hold
 
 1. **Choose files or a folder.** Open [runedrop.app](https://runedrop.app/) and drop files or a whole folder on the page, or press **Choose files**. A folder keeps its paths. **Add more** adds files, and each file has a button to remove it.
 2. **Choose how long it lasts.** Under **Delete after**, keep the default or pick another time. See [Link expiry and download limits](../link-expiry/).
-3. **Add a limit or a password, if you want.** Under **Download limit**, pick 1, 5, 10, 25 or 100 downloads, or **No limit**. A [password](../password-protected-links/) is optional.
+3. **Add a limit or a password, if you want.** Under **Download limit**, pick 1, 5, 10, 25 or 100 downloads, or **No limit**. A [password](../password-protected-links/) is optional. With pictures or videos among the files, **Show previews** decides whether the link shows a small picture of each: see [Previews of pictures and videos](../view-pictures-videos-and-text/#previews-of-pictures-and-videos).
 4. **Create the link.** Press **Create link**. When **Your link is ready** shows, press **Copy link** and send it by email, chat or any way you like.
 
 The recipient needs no account and no app: the link opens in a current version of Chrome, Edge, Firefox or Safari, on a computer or a phone.

@@ -14,7 +14,7 @@ You need no account and no app. A RuneDrop link opens in a current version of Ch
 2. **Enter the password, if there is one.** The page says **This transfer is protected**. Type the password the sender gave you and press **Unlock**.
 3. **Download.** Press **Download** for a single file, or **Download all (.zip)** for several. Each file also has a button of its own.
 
-The page lists the file names and sizes before anything is fetched, and says how long the transfer stays available and how many downloads are left.
+The page lists the file names and sizes before anything is fetched, and says how long the transfer stays available and how many downloads are left. Pictures and videos show a small preview, if the sender left previews on. Looking at previews does not count as a download.
 
 ## While it downloads
 

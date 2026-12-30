@@ -71,6 +71,17 @@ Nothing in the PDF is run or followed: links in it cannot be clicked, and a form
 
 Some PDFs leave text, notes or form entries for the app that opens them to draw. The page then says that something may be missing: download the file to see all of it. A PDF with a password, a damaged one and a very complex one do not open in the page. PDFs up to {{ f.viewSize }} open in the page; larger ones are downloaded.
 
+## Previews of pictures and videos
+
+A preview is a small picture shown in the list of files: a small copy of a photo, or one frame of a video. Your browser makes it when you send a file or add it to your Drive, and encrypts it on your device, as it does the file. RuneDrop cannot see it.
+
+- Whoever opens your link sees the previews before downloading. If the link has a password, they show once it is entered.
+- **Show previews** turns them on or off for each link. It is on to begin with, except on a link with a download limit.
+- If it is off when you send files, no previews are made. If it is off when you share from your Drive, the link does not show them.
+- Looking at previews does not use up a download.
+
+A file whose picture your browser cannot read, such as HEIC in most browsers, shows an icon instead.
+
 ## Downloads and limits
 
 Viewing a picture, watching a video or reading a file or a PDF counts as a download, also against a [download limit](../link-expiry/). On a link with one download left, the first picture, video, text or PDF you open uses it up; the rest of that link's files can still be opened and downloaded from the same page.

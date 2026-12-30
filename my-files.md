@@ -34,6 +34,14 @@ On a phone the path is a strip above the folder's name, and the folders at the s
 - **Download** saves a file, or every file you selected, decrypted on your device.
 - **View**, **Watch** and **Read** work as on a download page: see [View pictures, watch videos and read text and PDFs](../view-pictures-videos-and-text/).
 
+## Previews, and list or grid
+
+Pictures and videos show a small preview in place of an icon. **List** and **Grid**, above the files, change how they are laid out, and your browser remembers which one you chose.
+
+If a picture or a video has no preview yet, your browser makes one while you look at the folder. It has to download the file for that, and those downloads count toward your plan. A very large picture, and a file you saved from somebody else's link, get their preview when you open them. A browser that is set to save data makes none by itself.
+
+Previews are encrypted on your device, like the files. See [Previews of pictures and videos](../view-pictures-videos-and-text/#previews-of-pictures-and-videos).
+
 ## The menu
 
 Right-click a file or a folder for its menu:

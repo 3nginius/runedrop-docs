@@ -15,7 +15,8 @@ A share link lets someone download a copy of files from your [Drive](../my-files
 3. Choose a download limit, or **No limit**.
 4. Add a password if you want one, and send it by another route than the link.
 5. Leave **Others can save it to their own Drive** ticked, or untick it. With a download limit, the link cannot be saved from.
-6. Press **Create link**, then **Copy**.
+6. For pictures and videos, leave **Show previews** ticked, or untick it. With a download limit it starts unticked.
+7. Press **Create link**, then **Copy**.
 
 The link opens like any RuneDrop link: no account or app is needed, and the files are decrypted on the recipient's device. Several files can be downloaded one by one or as a .zip, and videos and text files can be [watched or read](../watch-videos-and-read-text/) in the page.
 
