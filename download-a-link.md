@@ -44,7 +44,7 @@ QR Code is a registered trademark of DENSO WAVE INCORPORATED.
 
 ## Open files without downloading
 
-Pictures, videos and text files can be viewed, watched or read in the page: see [View pictures, watch videos and read text](../view-pictures-videos-and-text/).
+Pictures, videos, text files and PDFs can be viewed, watched or read in the page: see [View pictures, watch videos and read text and PDFs](../view-pictures-videos-and-text/).
 
 ## Related
 

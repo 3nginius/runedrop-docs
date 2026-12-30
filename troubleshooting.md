@@ -38,13 +38,16 @@ Large downloads need free space on the device. Free some, or download the files 
 **I cannot find the downloaded file.**
 If your browser let you choose a folder, the file is there and not in the browser's downloads list. Otherwise open it from your browser's downloads, or choose **Download again**.
 
-## Videos and text
+## Videos, text and PDFs
 
 **A video will not play.**
 Some private windows, and some video formats, do not play in a page. Download the video and open it in another app.
 
 **A text file does not show.**
 It holds something other than text. Download it and open it in another app.
+
+**A PDF does not show, or something is missing in it.**
+A PDF with a password, a damaged one or a very large or complex one does not open in the page, and some leave parts for other apps to draw. Download it and open it in another app.
 
 ## Account and Drive
 

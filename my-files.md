@@ -9,7 +9,7 @@ description: "Drive is RuneDrop's private, end-to-end encrypted storage on every
 
 Drive comes with every [plan](../plans-and-pricing/). What you put there is encrypted on your device and never expires, and no link leads to it unless you make one. Your files, their names and your folders are encrypted on your device with AES-256-GCM before anything is uploaded; RuneDrop stores only sealed data.
 
-Open it at [runedrop.app/files](https://runedrop.app/files/). If it asks, unlock it with your password or [recovery code](../recovery-code-and-passwords/).
+Open it at [drive.runedrop.app](https://drive.runedrop.app/). If it asks, unlock it with your password or [recovery code](../recovery-code-and-passwords/).
 
 ## Add files
 
@@ -30,9 +30,9 @@ On a phone the path is a strip above the folder's name, and the folders at the s
 
 ## Open, download and preview
 
-- **Click** a file to open it: a video plays, a picture or a text file shows, a folder opens, and any other file shows its details, with **Download** and **Share a link**.
+- **Click** a file to open it: a video plays, a picture, a text file or a PDF shows, a folder opens, and any other file shows its details, with **Download** and **Share a link**.
 - **Download** saves a file, or every file you selected, decrypted on your device.
-- **View**, **Watch** and **Read** work as on a download page: see [View pictures, watch videos and read text](../view-pictures-videos-and-text/).
+- **View**, **Watch** and **Read** work as on a download page: see [View pictures, watch videos and read text and PDFs](../view-pictures-videos-and-text/).
 
 ## The menu
 
@@ -40,7 +40,7 @@ Right-click a file or a folder for its menu:
 
 | Item | What it does |
 |:--|:--|
-| **View**, **Watch** or **Read** | For a picture, a video or a text file: opens it in the page |
+| **View**, **Watch** or **Read** | For a picture, a video, a text file or a PDF: opens it in the page |
 | **Download** | Saves it, decrypted on your device |
 | **Rename** | A new name; names cannot have `/`, `\` or `:` in them |
 | **Move to…** | Into another folder |

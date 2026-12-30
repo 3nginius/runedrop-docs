@@ -1,12 +1,12 @@
 ---
-title: View pictures, watch videos and read text in the browser
+title: View pictures, watch videos and read text and PDFs in the browser
 nav_order: 6
 permalink: /view-pictures-videos-and-text/
 redirect_from: /watch-videos-and-read-text/
-description: "View pictures, watch videos with subtitles and read text files from a RuneDrop link or your Drive without downloading them first, decrypted on your device."
+description: "View pictures, watch videos with subtitles and read text files and PDFs from a RuneDrop link or your Drive without downloading them first, decrypted on your device."
 ---
 {% assign f = site.data.facts %}
-# View pictures, watch videos and read text in the browser
+# View pictures, watch videos and read text and PDFs in the browser
 
 Some files open right in the page, on a download page and in your [Drive](../my-files/). They are decrypted on your device, as a download would be.
 
@@ -59,9 +59,21 @@ Press **Read** beside a text file, such as `.txt`, `.md`, `.log`, `.csv`, `.json
 
 A very large file shows its beginning; download it to read all of it. A file that does not hold text is not shown.
 
+## Read a PDF
+
+Press **Read** beside a PDF, or click it in your Drive. Its pages are drawn on your device, under one another, and the bar says which one you are on.
+
+- **Zoom in** and **Zoom out** change the size, and so do the + and − keys. **Fit to width** makes the page as wide as the window; press it again to go back.
+- Text can be selected and copied, unless the PDF is a scan.
+- **Download** saves the PDF itself.
+
+Nothing in the PDF is run or followed: links in it cannot be clicked, and a form cannot be filled in. Download it for that.
+
+Some PDFs leave text, notes or form entries for the app that opens them to draw. The page then says that something may be missing: download the file to see all of it. A PDF with a password, a damaged one and a very complex one do not open in the page. PDFs up to {{ f.viewSize }} open in the page; larger ones are downloaded.
+
 ## Downloads and limits
 
-Viewing a picture, watching a video or reading a file counts as a download, also against a [download limit](../link-expiry/). On a link with one download left, the first picture, video or text you open uses it up; the rest of that link's files can still be opened and downloaded from the same page.
+Viewing a picture, watching a video or reading a file or a PDF counts as a download, also against a [download limit](../link-expiry/). On a link with one download left, the first picture, video, text or PDF you open uses it up; the rest of that link's files can still be opened and downloaded from the same page.
 
 ## Related
 
