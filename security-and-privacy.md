@@ -40,6 +40,10 @@ RuneDrop says plainly where "we cannot open it" does not hold:
 1. **An account that signs in with Google and has no recovery code.** RuneDrop keeps a copy of the key to what is saved in it, links and files, so it opens wherever you sign in. [Turning on a recovery code](../recovery-code-and-passwords/) ends that.
 2. **A report.** Whoever has a link can send it to RuneDrop whole, so that a person can check what it leads to.
 
+## Code you can read
+
+The encryption core, which the website and the command-line program share, is [open source](https://github.com/3nginius/runedrop-cli) under the MIT or Apache 2.0 licence. So are [the command-line program](../command-line/) and the description of the protocol. The website's pages and the server are not.
+
 ## What encryption cannot do
 
 - Anyone who has the whole link can open the files. Share it only with the people it is for, and add a password or a download limit when the channel is not private.

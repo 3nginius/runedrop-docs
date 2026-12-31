@@ -2,14 +2,36 @@
 title: The runedrop command-line program
 nav_order: 16
 permalink: /command-line/
-description: "Send and download encrypted RuneDrop links from a terminal or a script. Install the runedrop program on Windows, macOS or Linux, check its signature, first commands."
+description: "Send and download encrypted RuneDrop links from a terminal or a script. The open-source runedrop program installs with one command on Windows, macOS or Linux."
 ---
 {% assign f = site.data.facts %}
 # The runedrop command-line program
 
-`runedrop` sends files as links, downloads links and works with your Drive from a terminal or a script. It encrypts on your computer with the same core as the website, so RuneDrop sees no more than it does from a browser. Version {{ f.cliVersion }}, released {{ f.cliDate }}.
+`runedrop` sends files as links, downloads links and works with your Drive from a terminal or a script. It encrypts on your computer with the same core as the website, so RuneDrop sees no more than it does from a browser. It is [open source](#source-code). Version {{ f.cliVersion }}, released {{ f.cliDate }}.
 
-## Download
+## Install
+
+On **macOS** and **Linux**:
+
+```sh
+curl -fsSL https://runedrop.app/install.sh | sh
+```
+
+On **Windows**, in PowerShell:
+
+```powershell
+irm https://runedrop.app/install.ps1 | iex
+```
+
+The script downloads the file for your system, checks it against the checksum of the release and puts it in a folder of your own: `~/.local/bin` on macOS and Linux, `%LOCALAPPDATA%\Programs\RuneDrop` on Windows. It asks for no administrator password. On Windows it adds that folder to your PATH; on macOS and Linux it tells you what to run if your terminal does not look there yet. To choose another folder, set the environment variable `RUNEDROP_DIR` first: `export RUNEDROP_DIR=~/bin`, or `$env:RUNEDROP_DIR = 'C:\Tools'` in PowerShell.
+
+- **To read the script first**, open its address in a browser. It is short.
+- **To update**, run the same command again.
+- **To remove the program**, delete that file.
+
+Run `runedrop --version` to check.
+
+## Download the file yourself
 
 The program is one file, for Windows (x86-64), macOS (Apple silicon and Intel) and Linux (x86-64 and ARM64). Download it from the **[command-line page on runedrop.app](https://runedrop.app/command-line/)**, which lists each file's size and SHA-256.
 
@@ -23,12 +45,10 @@ Every release comes with `SHA256SUMS`, the checksums of its files, and `SHA256SU
 
 The files are signed by RuneDrop, not by Apple or Microsoft. A browser may warn about a file downloaded with it; the page's commands download with `curl`, which macOS and Windows do not mark.
 
-## Install
+Then put it in its place:
 
 - **Linux and macOS**: make the file executable and move it to a folder in your PATH, named `runedrop`.
 - **Windows**: put it in a folder of your own and add that folder to your PATH, named `runedrop.exe`.
-
-Run `runedrop --version` to check.
 
 ## First commands
 
@@ -62,7 +82,17 @@ Put a link in quotes: it contains a `#`, which some shells read as the start of 
 
 ## Source code
 
-The program and its encryption core are open source, under the MIT or Apache 2.0 licence, at **[github.com/3nginius/runedrop-cli](https://github.com/3nginius/runedrop-cli)**. The repository also holds the protocol specification, so you can see exactly how your files are encrypted, build the program yourself, and report a security problem privately.
+The program and its encryption core are open source, under the MIT or Apache 2.0 licence, at **[github.com/3nginius/runedrop-cli](https://github.com/3nginius/runedrop-cli)**. The repository also holds the protocol specification, so you can see exactly how your files are encrypted and report a security problem privately. RuneDrop's web pages and its server are not open source.
+
+To build version {{ f.cliVersion }} yourself, with Git and Rust 1.95 or later:
+
+```sh
+git clone --depth 1 --branch v{{ f.cliVersion }} https://github.com/3nginius/runedrop-cli
+cd runedrop-cli
+cargo build --release --locked -p runedrop-cli
+```
+
+The program is then `target/release/runedrop-cli`, or `runedrop-cli.exe` on Windows.
 
 ## Related
 

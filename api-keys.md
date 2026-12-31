@@ -7,7 +7,7 @@ description: "RuneDrop API keys let your own programs and scripts send encrypted
 {% assign f = site.data.facts %}
 # API keys
 
-On every [plan](../plans-and-pricing/), your own programs and scripts can use RuneDrop with an API key: send links, download them, and work with your [Drive](../my-files/). Files are encrypted on the computer the program runs on, as they are in the browser, so RuneDrop cannot open them.
+On every [plan](../plans-and-pricing/), your own programs and scripts can use RuneDrop with an API key: send links and work with your [Drive](../my-files/). Files are encrypted on the computer the program runs on, as they are in the browser, so RuneDrop cannot open them.
 
 ## Make a key
 

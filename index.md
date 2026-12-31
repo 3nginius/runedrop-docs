@@ -6,7 +6,7 @@ description: "Guides to RuneDrop, end-to-end encrypted file sharing: send large 
 {% assign f = site.data.facts %}
 # RuneDrop Help Center
 
-RuneDrop sends files as a link, encrypted in your browser before anything is uploaded. The key is part of the link, after the `#`, so RuneDrop stores only sealed data and cannot open what you send. Sending up to {{ f.size }} is free and needs no account.
+RuneDrop sends files as a link, encrypted in your browser before anything is uploaded. The key is part of the link, after the `#`, so RuneDrop stores only sealed data and cannot open what you send. Sending up to {{ f.size }} is free and needs no account. The encryption core and the command-line program are [open source](https://github.com/3nginius/runedrop-cli).
 
 These guides explain every feature, one question at a time.
 {: .fs-5 .fw-300 }
@@ -42,7 +42,7 @@ These guides explain every feature, one question at a time.
 ## For developers
 
 - [API keys](api-keys/): let your own programs send links and use your Drive.
-- [The runedrop command-line program](command-line/): install, check its signature, first commands.
+- [The runedrop command-line program](command-line/): open source, installed with one command.
 
 ## Help
 
